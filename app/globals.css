@@ -1,0 +1,356 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-gradient-from:rgb(0, 0, 0);
+    --color-gradient-to: #040e8a;
+    --darkblue: #010b74;
+    --darkbluedarker: #000547;
+    --darkbluedarktb: #00076d56;
+    --darkbluedark: #00086d;
+    --color-gradient-stops: var(--color-gradient-from), var(--color-gradient-to);
+    --blue-lite: #02f1fe;
+    --blue-lesslight: #001d4b;
+    --blue-gradlight: #02f1fe1a;
+    --blue-gradless: #06b6d485;
+    --blue-lightless: #02255e;
+    --blue-cyan: #06b6d4;
+    --blue-emerald: #10b981;
+    --blue-violet: #6366f1;
+    --blue-pink: #ec4899;
+    --blue-gray: #64748b;
+
+    --soft-white: #f1f5f9;
+    --soft-gray: #4b5563 ;
+    --midnight: #1e293b;
+    --indigo: #4f46e5;
+  }
+
+  .dark {
+    /* You can adjust these for dark mode if needed */
+    --color-gradient-from: #030b72;
+    --color-gradient-to: #050aa1;
+    --color-gradient-stops: var(--color-gradient-from), var(--color-gradient-to);
+  }
+}
+
+/* Estilos Neumórficos */
+.neu-container {
+  background: linear-gradient(145deg, #f0f0f0, #cacaca);
+  box-shadow: 20px 20px 60px #bebebe,
+              -20px -20px 60px #ffffff;
+}
+
+.neu-btn {
+  background: linear-gradient(145deg, #f0f0f0, #cacaca);
+  box-shadow: 5px 5px 10px #bebebe,
+             -5px -5px 10px #ffffff;
+  transition: all 0.2s ease;
+}
+
+.neu-btn:hover {
+  box-shadow: inset 5px 5px 10px #bebebe,
+              inset -5px -5px 10px #ffffff;
+  transform: translateY(2px);
+}
+
+.neu-btn:active {
+  box-shadow: inset 5px 5px 10px #bebebe,
+              inset -5px -5px 10px #ffffff;
+  transform: translateY(4px);
+}
+
+.neu-btn-inset {
+  background: linear-gradient(145deg, #f0f0f0, #cacaca);
+  box-shadow: inset 5px 5px 10px #bebebe,
+              inset -5px -5px 10px #ffffff;
+}
+
+.neu-input-container {
+  position: relative;
+  border-radius: 20px;
+  background: linear-gradient(145deg, #f0f0f0, #cacaca);
+  box-shadow: inset 8px 8px 16px #d5d5d5,
+              inset -8px -8px 16px #ffffff;
+}
+
+.neu-input {
+  width: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #4a5568;
+  font-size: 1rem;
+  border-radius: 20px;
+}
+
+.neu-input:focus {
+  box-shadow: inset 8px 8px 16px #d5d5d5,
+              inset -8px -8px 16px #ffffff;
+}
+
+.neu-input::placeholder {
+  color: #a0aec0;
+}
+
+.neu-btn-icon {
+  background: linear-gradient(145deg, #f0f0f0, #cacaca);
+  box-shadow: 3px 3px 6px #bebebe,
+             -3px -3px 6px #ffffff;
+  transition: all 0.2s ease;
+}
+
+.neu-btn-icon:hover {
+  box-shadow: inset 3px 3px 6px #bebebe,
+              inset -3px -3px 6px #ffffff;
+}
+
+.neu-btn-gradient {
+  background: linear-gradient(145deg, #3b82f6, #06b6d4);
+  box-shadow: 8px 8px 16px #bebebe,
+             -8px -8px 16px #ffffff;
+  position: relative;
+  overflow: hidden;
+}
+
+.neu-btn-gradient:hover:not(:disabled) {
+  background: linear-gradient(145deg, #2563eb, #0891b2);
+  box-shadow: 4px 4px 8px #bebebe,
+             -4px -4px 8px #ffffff;
+  transform: translateY(-2px);
+}
+
+.neu-btn-gradient:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: inset 4px 4px 8px rgba(0, 0, 0, 0.2),
+              inset -4px -4px 8px rgba(255, 255, 255, 0.2);
+}
+
+.neu-btn-gradient:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.neu-btn-gradient::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+  transition: 0.5s;
+}
+
+.neu-btn-gradient:hover::before {
+  left: 100%;
+}
+/* Then you can use these variables in your classes */
+@layer utilities {
+  .bg-gradient-blue {
+    background-image: linear-gradient(to right, var(--color-gradient-stops));
+  }
+  
+  /* Optional: Add direction variants */
+  .bg-gradient-blue-t {
+    background-image: linear-gradient(to top, var(--color-gradient-stops));
+  }
+  .bg-gradient-blue-tr {
+    background-image: linear-gradient(to top right, var(--color-gradient-stops));
+  }
+  .bg-gradient-blue-r {
+    background-image: linear-gradient(to right, var(--color-gradient-stops));
+  }
+  .bg-gradient-blue-br {
+    background-image: linear-gradient(to bottom right, var(--color-gradient-stops));
+  }
+  .bg-gradient-blue-b {
+    background-image: linear-gradient(to bottom, var(--color-gradient-stops));
+  }
+  .bg-gradient-blue-bl {
+    background-image: linear-gradient(to bottom left, var(--color-gradient-stops));
+  }
+  .bg-gradient-blue-l {
+    background-image: linear-gradient(to left, var(--color-gradient-stops));
+  }
+  .bg-gradient-blue-tl {
+    background-image: linear-gradient(to top left, var(--color-gradient-stops));
+  }
+  .bg-darkBlue {
+    background-image: var(--darkBlue);
+  }
+    /* Azul + Ciano */
+    .bg-gradient-blue-cyan {
+      background-image: linear-gradient(to right, var(--color-gradient-from), var(--blue-cyan));
+    }
+  
+    /* Azul + Verde Esmeralda */
+    .bg-gradient-blue-emerald {
+      background-image: linear-gradient(to right, var(--color-gradient-from), var(--blue-emerald));
+    }
+  
+    /* Azul + Roxo */
+    .bg-gradient-blue-violet {
+      background-image: linear-gradient(to right, var(--color-gradient-from), var(--blue-violet));
+    }
+  
+    /* Azul + Rosa */
+    .bg-gradient-blue-pink {
+      background-image: linear-gradient(to right, var(--color-gradient-from), var(--blue-pink));
+    }
+  
+    /* Azul + Indigo */
+    .bg-gradient-blue-indigo {
+      background-image: linear-gradient(to right, var(--color-gradient-from), var(--indigo));
+    }
+  
+    /* Azul + Azul Claro */
+    .bg-gradient-blue-light {
+      background-image: linear-gradient(to right, var(--color-gradient-from), var(--blue-light));
+    }
+  
+    /* Azul + Cinza Azulado */
+    .bg-gradient-blue-gray {
+      background-image: linear-gradient(to right, var(--color-gradient-from), var(--blue-gray));
+    }
+  
+    /* Azul com fundo escuro tipo "midnight" */
+    .bg-gradient-blue-midnight {
+      background-image: linear-gradient(to right, var(--midnight), var(--color-gradient-to));
+    }
+  
+    /* Azul com branco suave */
+    .bg-gradient-blue-soft {
+      background-image: linear-gradient(to right, var(--soft-white), var(--color-gradient-to));
+    }
+  
+    /* Azul com cinza suave */
+    .bg-gradient-blue-gray-soft {
+      background-image: linear-gradient(to right, var(--soft-gray), var(--color-gradient-to));
+    }
+  .bg-gradient-blue-soft {
+    background-image: linear-gradient(to right, var(--soft-white), var(--color-gradient-to));
+  }  
+    /* Gradiente Dark Blue + Light Blue */
+    .bg-gradient-darkblue-light {
+      background-image: linear-gradient(to right, var(--darkblue), var(--blue-light));
+    }
+    .bg-gradient-darkblue-lightless {
+      background-image: linear-gradient(to left, var(--darkbluedarker), var(--blue-lightless));
+    }
+    .bg-gradient-darkblue-lesslight {
+      background-image: linear-gradient(to top, var(--blue-light), var(--blue-cyan));
+    }
+    .bg-gradient-lesslight {
+      background-image: linear-gradient(to top, var(--blue-gradless), var(--blue-gradlight));
+    }
+  
+    /* Gradiente Dark Blue + Cyan */
+    .bg-gradient-darkblue-cyan {
+      background-image: linear-gradient(to right, var(--darkblue), var(--blue-cyan));
+    }
+  
+    /* Gradiente Dark Blue + Emerald */
+    .bg-gradient-darkblue-emerald {
+      background-image: linear-gradient(to right, var(--darkblue), var(--blue-emerald));
+    }
+  
+    /* Gradiente Dark Blue + Violet */
+    .bg-gradient-darkblue-violet {
+      background-image: linear-gradient(to right, var(--darkblue), var(--blue-violet));
+    }
+  
+    /* Gradiente Dark Blue + Pink */
+    .bg-gradient-darkblue-pink {
+      background-image: linear-gradient(to right, var(--darkblue), var(--blue-pink));
+    }
+  
+    /* Gradiente Dark Blue + Indigo */
+    .bg-gradient-darkblue-indigo {
+      background-image: linear-gradient(to right, var(--darkblue), var(--indigo));
+    }
+  
+    /* Gradiente Dark Blue + Soft White */
+    .bg-gradient-darkblue-soft {
+      background-image: linear-gradient(to right, var(--darkblue), var(--soft-white));
+    }
+  
+    /* Gradiente Dark Blue + Soft Gray */
+    .bg-gradient-darkblue-gray-soft {
+      background-image: linear-gradient(to right, var(--darkblue), var(--soft-gray));
+    }
+  
+    /* Gradiente Dark Blue + Midnight */
+    .bg-gradient-darkblue-midnight {
+      background-image: linear-gradient(to right, var(--darkblue), var(--midnight));
+    }
+  
+    /* Gradiente Dark Blue para mais escuro */
+    .bg-gradient-darkblue-darker {
+      background-image: linear-gradient(to right, var(--darkblue), #02073a);
+    }
+  
+    /* Gradiente Dark Blue para preto */
+    .bg-gradient-darkblue-black {
+      background-image: linear-gradient(to right, var(--darkblue), #000000);
+    }
+  
+    /* Gradiente Dark Blue para branco */
+    .bg-gradient-darkblue-white {
+      background-image: linear-gradient(to right, var(--darkblue), #ffffff);
+    }
+  
+    /* Gradiente Dark Blue em diferentes direções */
+    .bg-gradient-darkblue-t {
+      background-image: linear-gradient(to top, var(--darkblue), var(--blue-light));
+    }
+    
+    .bg-gradient-darkblue-tr {
+      background-image: linear-gradient(to top right, var(--darkblue), var(--blue-violet));
+    }
+    
+    .bg-gradient-darkblue-br {
+      background-image: linear-gradient(to bottom right, var(--darkblue), var(--blue-cyan));
+    }
+    
+    .bg-gradient-darkblue-radial {
+      background-image: radial-gradient(circle, var(--darkblue), var(--blue-indigo));
+    }
+}
+
+@keyframes pulse-slow {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.8;
+    transform: scale(1.05);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-pulse-slow {
+  animation: pulse-slow 2s infinite;
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.2s ease-out forwards;
+}
+
+/* Suavizar transições */
+* {
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
