@@ -184,7 +184,7 @@ export function LatestEvents() {
                 </button>
               </div>
             )}
-            <Link href="https://backend-eventos.unitec.academy">
+            <Link href="https://univents.unitec.co.mz/eventos">
               <Button variant="outline" className="hidden text-midnight sm:flex">
                 Ver todos
                 <ArrowRight className="ml-2 w-4 h-4" />
@@ -295,7 +295,7 @@ export function LatestEvents() {
                           </span>
                         )}
                       </div>
-                      <Link href={`https://backend-eventos.unitec.academy/events/${event.id}`}>
+                      <Link href={`https://univents.unitec.co.mz/eventos/${event.id}`}>
                         <Button 
                           size="sm" 
                           className="bg-gradient-to-r from-purple-500 to-pink-500 hover:from-purple-600 hover:to-pink-600 text-white"
@@ -332,7 +332,7 @@ export function LatestEvents() {
 
         {/* Botão mobile */}
         <div className="text-center mt-8 sm:hidden">
-          <Link href="https://backend-eventos.unitec.academy">
+          <Link href="https://univents.unitec.co.mz/eventos">
             <Button variant="outline">
               Ver todos os eventos
               <ArrowRight className="ml-2 w-4 h-4" />

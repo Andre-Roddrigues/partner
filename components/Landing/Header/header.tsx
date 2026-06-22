@@ -65,9 +65,6 @@ export function Header() {
                   alt="Unitec"
                   className="object-contain"
                 />
-                <span className="hidden sm:inline-block text-xl font-bold bg-gradient-to-r from-blue-600 to-cyan-600 bg-clip-text text-transparent">
-                  Unitec
-                </span>
               </Link>
             </div>
 
@@ -89,7 +86,7 @@ export function Header() {
             </nav>
 
             {/* Ações da direita - Botão de CTA */}
-            <div className="flex items-center gap-3">
+            {/* <div className="flex items-center gap-3">
               <Link href="/contacto">
                 <Button
                   size="sm"
@@ -98,7 +95,7 @@ export function Header() {
                   Fale Conosco
                 </Button>
               </Link>
-            </div>
+            </div> */}
           </div>
         </div>
       </header>
