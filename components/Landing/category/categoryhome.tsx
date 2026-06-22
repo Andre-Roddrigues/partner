@@ -42,7 +42,7 @@ const categories = [
     icon: <MessageSquare size={24} />,
     label: "Contratar Serviços",
     description: "Mentorias e consultorias com os melhores profissionais do mercado.",
-    href: "https://profissionais.unitec.co.mz",
+    href: "https://uniprof.unitec.co.mz",
     buttonText: "Explorar Serviços",
     color: "from-blue-500 to-cyan-500",
     bgColor: "bg-purple-50",
@@ -74,7 +74,7 @@ const categories = [
     icon: <CalendarDays size={24} />,
     label: "Comprar Bilhetes",
     description: "Workshops, conferências e networking com os melhores especialistas.",
-    href: "https://events.unitec.co.mz/eventos",
+    href: "https://univents.unitec.co.mz/eventos",
     buttonText: "Ver Eventos",
     color: "from-blue-500 to-cyan-500",
     bgColor: "bg-orange-50",
@@ -235,27 +235,6 @@ export function CategoryHome({
                   {category.description}
                 </p>
 
-                {/* Stats */}
-                {/* {detailed && category.stats && (
-                  <div className="flex gap-4 mb-4 pb-3 border-b border-gray-100">
-                    {category.stats.map((stat, idx) => (
-                      <div key={idx} className="flex items-center gap-1">
-                        <div className={`${hoveredCard === index ? 'text-blue-500' : 'text-gray-400'}`}>
-                          {stat.icon}
-                        </div>
-                        <div>
-                          <span className={`text-xs font-semibold ${
-                            hoveredCard === index ? 'text-gray-900' : 'text-gray-700'
-                          }`}>
-                            {stat.value}
-                          </span>
-                          <span className="text-xs text-gray-500 ml-0.5">{stat.label}</span>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                )} */}
-
                 {/* Features */}
                 {detailed && category.features && (
                   <div className="mb-4 space-y-1.5">
@@ -289,30 +268,6 @@ export function CategoryHome({
             </motion.div>
           ))}
         </motion.div>
-
-        {/* Call to action adicional */}
-        {/* <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5, delay: 0.4 }}
-          viewport={{ once: true }}
-          className="text-center mt-12"
-        >
-          <div className="inline-flex items-center gap-6 text-sm text-gray-500">
-            <span className="flex items-center gap-2">
-              <CheckCircle size={16} className="text-green-500" />
-              Pagamento Seguro
-            </span>
-            <span className="flex items-center gap-2">
-              <Award size={16} className="text-blue-500" />
-              Garantia Unitec
-            </span>
-            <span className="flex items-center gap-2">
-              <Users size={16} className="text-purple-500" />
-              +50.000 Usuários
-            </span>
-          </div>
-        </motion.div> */}
       </div>
     </section>
   );

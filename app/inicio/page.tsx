@@ -10,8 +10,8 @@ const Cards: React.FC = () => {
   return (
     <div className='overflow-hidden transition-all  text-white min-h-screen scroll-smooth'>
       <HeroSection />
-      <StepsSection />
       <CategoryHome title="Escolha o que precisa" subtitle="" columns={5} background="light" />
+      <StepsSection />
       <section id="cursos">
       <LatestCourses />
       </section>

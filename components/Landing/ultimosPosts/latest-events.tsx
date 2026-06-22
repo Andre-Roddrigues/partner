@@ -295,7 +295,7 @@ export function LatestEvents() {
                           </span>
                         )}
                       </div>
-                      <Link href={`https://univents.unitec.co.mz/eventos/${event.id}`}>
+                      <Link href={`https://univents.unitec.co.mz/eventos/comprar/${event.id}`}>
                         <Button 
                           size="sm" 
                           className="bg-gradient-to-r from-purple-500 to-pink-500 hover:from-purple-600 hover:to-pink-600 text-white"
