@@ -18,8 +18,8 @@ app.prepare().then(() => {
     return handle(req, res);
   });
 
-  server.listen(5002, (err) => {
+  server.listen(3007, (err) => {
     if (err) throw err;
-    console.log("> Ready on http://localhost:5002");
+    console.log("> Ready on http://localhost:3007");
   });
 });
