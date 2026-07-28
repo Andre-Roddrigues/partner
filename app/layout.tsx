@@ -68,5 +68,5 @@ export  default async function RootLayout({
 }
 async function HeaderWrapper() {
   const userIsAuthenticated = await isAuthenticated();
-  return <Header isAuthenticated={userIsAuthenticated} />;
+  return <Header />;
 }
